@@ -17,7 +17,7 @@ dependencies:
   shared_preferences: ^2.3.1 # Lưu trữ dữ liệu cục bộ, Chương 8
   cupertino_icons: ^1.0.8
   http: ^1.2.0 # HTTP và mạng, Chương 8
-  dio: ^5.4.3+1 
+  dio: ^5.7.0
 
 dev_dependencies:
   flutter_test:

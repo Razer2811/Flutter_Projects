@@ -1,10 +1,10 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:shop_easy/features/product/screens/product_list_screen.dart';
 
 import '../../../core/constants/app_colors.dart';
 import '../../../core/constants/app_sizes.dart';
 import 'register_screen.dart';
 import 'forgot_password_screen.dart';
-import 'profile_screen.dart';
 
 class DangNhap extends StatefulWidget {
   const DangNhap({super.key});
@@ -197,7 +197,7 @@ class _DangNhapState extends State<DangNhap> {
     if (email == 'test@gmail.com' && matKhau == '12345') {
       Navigator.push(
         context,
-        MaterialPageRoute(builder: (context) => const Profile()),
+        MaterialPageRoute(builder: (context) => const ProductListScreen()),
       );
     } else {
       ScaffoldMessenger.of(context).showSnackBar(
